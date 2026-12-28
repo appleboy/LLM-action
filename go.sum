@@ -1,5 +1,5 @@
-github.com/appleboy/com v1.2.2 h1:eLoAqD305sRVkudcQfsKOdqhIcd+PFCbXnLsGgO/K3E=
-github.com/appleboy/com v1.2.2/go.mod h1:RrVtZRIoYKWM2FD9TmURrytp0NUy/8OZq8SMXpQZQI8=
+github.com/appleboy/com v1.2.3 h1:2/9Sor5Uvk+gftLB+yDohmBfwKWGq/YAjCQuLG6Qd2s=
+github.com/appleboy/com v1.2.3/go.mod h1:VBjpTnCka9hwW6JA6e0U2Fv7Pn86W/ZQj822cr1shOE=
 github.com/sashabaranov/go-openai v1.43.0 h1:HNRpO8TAQ01ssO7aPXO/68QRlcCCYQQ5GfHbFceRZcY=
 github.com/sashabaranov/go-openai v1.43.0/go.mod h1:lj5b/K+zjTSFxVLijLSTDZuP7adOgerWeFyZLUhAKRg=
 github.com/yassinebenaid/godump v0.11.1 h1:SPujx/XaYqGDfmNh7JI3dOyCUVrG0bG2duhO3Eh2EhI=
